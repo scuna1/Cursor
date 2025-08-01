@@ -1,0 +1,114 @@
+4-FACTOR ANOVA ANALYSIS REPORT
+==================================================
+Analysis date: 2025-08-01 22:52:45
+Data source: Data for ANOVA.xlsx
+
+DATA SUMMARY:
+  • Total observations: 12
+  • Dependent variable: Result
+  • Independent variables: A, B, C, D (4 factors)
+
+    - Factor A: 2 levels [0, 1]
+    - Factor B: 2 levels [0, 1]
+    - Factor C: 2 levels [0, 1]
+    - Factor D: 2 levels [0, 1]
+
+DESCRIPTIVE STATISTICS:
+  • Mean: 63.67
+  • Standard Deviation: 39.74
+  • Range: 20.00 to 108.00
+  • Median: 62.00
+
+FACTOR LEVEL MEANS:
+  • Factor A:
+    - Level 0: 64.33
+    - Level 1: 63.00
+  • Factor B:
+    - Level 0: 25.83
+    - Level 1: 101.50
+  • Factor C:
+    - Level 0: 62.00
+    - Level 1: 64.50
+  • Factor D:
+    - Level 0: 63.50
+    - Level 1: 63.83
+
+ASSUMPTION TESTING:
+  • Normality tests:
+    - Shapiro-Wilk: p = 0.0020
+    - D'Agostino: p = 0.0007
+    → WARNING: Data may violate normality assumption
+  • Homogeneity of variance (Levene's test):
+    - Factor A: p = 0.3978
+      → Homogeneity satisfied
+    - Factor B: p = 0.0895
+      → Homogeneity satisfied
+    - Factor C: p = 0.1029
+      → Homogeneity satisfied
+    - Factor D: p = 0.3122
+      → Homogeneity satisfied
+
+ANOVA RESULTS:
+  Main Effects Model: Result ~ A + B + C + D
+
+  • Factor A:
+    - F(1, 7) = 0.225
+    - p-value = 0.6494 ns
+    - No significant effect
+
+  • Factor B:
+    - F(1, 7) = 725.761
+    - p-value = 0.0000 ***
+    - SIGNIFICANT effect detected
+
+  • Factor C:
+    - F(1, 7) = 0.887
+    - p-value = 0.3776 ns
+    - No significant effect
+
+  • Factor D:
+    - F(1, 7) = 0.197
+    - p-value = 0.6704 ns
+    - No significant effect
+
+EFFECT SIZES (η²):
+  • Factor A: η² = 0.000
+    → small effect size
+  • Factor B: η² = 0.989
+    → large effect size
+  • Factor C: η² = 0.001
+    → small effect size
+  • Factor D: η² = 0.000
+    → small effect size
+
+MODEL SUMMARY:
+  • R-squared: 0.990
+  • Adjusted R-squared: 0.985
+  • F-statistic: 181.722
+  • Model p-value: 0.0000
+
+CONCLUSIONS:
+  • 1 significant main effect(s) detected:
+    - Factor B: levels differ significantly
+      Level means: {0: np.float64(25.83), 1: np.float64(101.5)}
+
+  • Post-hoc analysis recommended for significant effects
+
+STATISTICAL RECOMMENDATIONS:
+  • Consider data transformation due to non-normality
+  • Small sample size (n=12) may limit statistical power
+  • Consider collecting additional data for more reliable results
+  • Validate results with independent data if possible
+  • Consider practical significance alongside statistical significance
+
+TECHNICAL NOTES:
+  • Analysis performed using Python with statsmodels
+  • Type II Sum of Squares used for ANOVA
+  • Alpha level set at 0.05 for significance testing
+  • Effect sizes calculated using eta-squared (η²)
+
+LEGEND:
+  *** p < 0.001 (highly significant)
+  **  p < 0.01  (very significant)
+  *   p < 0.05  (significant)
+  ns  p ≥ 0.05  (not significant)
