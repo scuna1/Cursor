@@ -1,0 +1,17 @@
+POST-HOC ANALYSIS RESULTS
+==============================
+
+Factor B - Tukey HSD Test:
+Multiple Comparison of Means - Tukey HSD, FWER=0.05
+==================================================
+group1 group2 meandiff p-adj lower   upper  reject
+--------------------------------------------------
+     0      1  75.6667   0.0 70.025 81.3084   True
+--------------------------------------------------
+
+Interpretation:
+- Highly significant difference between Factor B levels
+- Level 0 mean: 25.83
+- Level 1 mean: 101.50
+- Mean difference: 75.67 points
+- Large practical effect size
